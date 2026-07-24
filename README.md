@@ -81,7 +81,7 @@ The adapters are applied to the attention projection layers:
 
 Example configuration:
 
-```python
+"""python
 LoraConfig(
     r=8,
     lora_alpha=16,
@@ -94,7 +94,8 @@ LoraConfig(
     lora_dropout=0.05,
     bias="none",
     task_type="CAUSAL_LM"
-)
+)"""
+---
 
 ##How To Run
 
